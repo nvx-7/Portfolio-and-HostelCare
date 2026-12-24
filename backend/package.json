@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","dotenv":"^16.4.5","express":"^4.19.2","mysql2":"^3.11.0"},"description":"HostelCare backend - Node.js + Express + MySQL (SE 26ECSC204 team project)","main":"server.js","name":"hostelcare-backend","scripts":{"dev":"node server.js","seed":"node seed.js","start":"node server.js","test":"node smoke-test.js"},"type":"commonjs","version":"1.0.0"}

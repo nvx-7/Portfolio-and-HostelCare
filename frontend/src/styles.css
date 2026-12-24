@@ -1,0 +1,43 @@
+/* styles.css - HostelCare React frontend styles.
+   theme colours are the CSS variables in :root below. */
+:root{--brand:#4f46e5;--brand2:#7c3aed;--bg:#f4f6fb;--card:#fff;--text:#17203a;--muted:#68738f;--line:#e3e8f5;--red:#dc2626;--green:#16a34a}
+*{box-sizing:border-box} /* padding included in width, avoids layout overflow */
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text)}
+button{cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 14px;font-weight:700}
+button:hover{border-color:var(--brand)}
+button.primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border:none;width:100%;padding:12px}
+button:disabled{opacity:.5;cursor:not-allowed}
+input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfe;font:inherit;margin:6px 0}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:250px;background:linear-gradient(180deg,#1e1b4b,#312e81);color:#fff;padding:24px 18px;display:flex;flex-direction:column;gap:10px;position:sticky;top:0;height:100vh}
+.sidebar h1{margin:0 0 4px;font-size:26px}
+.sidebar button{text-align:left;background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.2)}
+.sidebar .credit{margin-top:auto;font-size:12px;color:#c7d2fe;line-height:1.6}
+.main{flex:1;padding:24px;max-width:980px;margin:0 auto;width:100%}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 4px 18px rgba(30,27,75,.06)}
+.card h3{margin:8px 0 4px}
+.card-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.badge{background:#eef2ff;color:var(--brand);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800}
+.badge.status{background:#ecfdf5;color:var(--green)}
+.b-Urgent{background:#fee2e2;color:var(--red)} .b-High{background:#ffedd5;color:#ea580c}
+.muted{color:var(--muted)} .small{font-size:12.5px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1} .row button{flex:0 0 auto}
+.filters{margin:10px 0}
+.timeline{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0;font-size:12.5px;color:var(--muted)}
+.timeline .done{color:var(--green);font-weight:800}
+.timeline .reopened{color:var(--red);font-weight:800}
+.error{background:#fee2e2;color:var(--red);border-radius:12px;padding:12px;margin:12px 0;font-weight:700}
+.toast{background:#dcfce7;color:var(--green);border-radius:12px;padding:12px;margin:12px 0;font-weight:700}
+.auth-wrap{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#1e1b4b,#4f46e5)}
+.auth-card{background:#fff;border-radius:20px;padding:32px;width:100%;max-width:420px;text-align:center}
+.tabs{display:flex;gap:8px;margin:16px 0}.tabs button{flex:1}.tabs .active{background:var(--brand);color:#fff}
+.demo-row{display:flex;gap:8px}.demo-row button{flex:1}
+.bell{position:relative}
+.bell-badge{background:var(--red);color:#fff;border-radius:999px;padding:1px 7px;font-size:11px;margin-left:4px}
+.bell-panel{position:absolute;right:0;top:48px;width:320px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 12px 32px rgba(0,0,0,.15);z-index:10}
+.bar-row{display:grid;grid-template-columns:130px 1fr 30px;gap:10px;align-items:center;margin:8px 0}
+.bar{background:#eef2ff;border-radius:999px;height:16px;overflow:hidden}
+.bar>div{background:linear-gradient(90deg,var(--brand),var(--brand2));height:100%;border-radius:999px}
+@media(max-width:720px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static}.main{padding:16px}}
